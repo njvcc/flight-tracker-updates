@@ -1,7 +1,7 @@
 {
- "version": 2,
- "size": 2419808,
- "sha256": "974896eed0c106f2548720e0e89c9582689a9969c643695b01ac9f6b44a9b3be",
- "url": "https://njvcc.github.io/flight-tracker-updates/display-2.bin",
- "sig": "MEUCIDm0wz6zUbMDrj0McgwQDHmv6f2lcrsAYn+gYs1ZWfYXAiEApuM5/00Am0UJDTUcYjVHpHbjcwN4yi+rBlAZB/aro5E="
+ "version": 3,
+ "size": 2554048,
+ "sha256": "55dd638340cf6d61604ffeeb496b6fcfacb5d74bc902c487539a655cb0434bee",
+ "url": "https://njvcc.github.io/flight-tracker-updates/display-3.bin",
+ "sig": "MEUCIGrSS+0JXdbjekreerbhHtrP4UlXzmq/qfMwwpqT+uNaAiEAmE8OjoNSx6G4zgdWSEekmw4NAtd8npIXPfz+lmOrljw="
 }
